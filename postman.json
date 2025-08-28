@@ -1,0 +1,366 @@
+{
+	"info": {
+		"_postman_id": "1479c259-c1b1-4018-a247-f9de062a1344",
+		"name": "My Collection",
+		"description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47974398",
+		"_collection_link": "https://jonathan-s-team-13.postman.co/workspace/c32971a3-b0b7-4d3b-86ed-2074cac72473/collection/47974398-1479c259-c1b1-4018-a247-f9de062a1344?action=share&source=collection_link&creator=47974398"
+	},
+	"item": [
+		{
+			"name": "musicapp",
+			"item": [
+				{
+					"name": "listaReproduccion",
+					"item": [
+						{
+							"name": "listar",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/lists",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"lists"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "buscar por nombre",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/lists/Favoritas",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"lists",
+										"Favoritas"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "agregar lista",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"id\": 1,\r\n  \"nombre\": \"Favoritas\",\r\n  \"descripcion\": \"Mis canciones favoritas\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseURL}}/lists",
+									"host": [
+										"{{baseURL}}"
+									],
+									"path": [
+										"lists"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'POST' \\\r\n  'http://localhost:8080/lists' \\\r\n  -H 'accept: */*' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -d '{\r\n  \"id\": 1,\r\n  \"nombre\": \"Favoritas\",\r\n  \"descripcion\": \"Mis canciones favoritas\"\r\n}'"
+							},
+							"response": []
+						},
+						{
+							"name": "eliminar por id",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseURL}}/lists/1",
+									"host": [
+										"{{baseURL}}"
+									],
+									"path": [
+										"lists",
+										"1"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'DELETE' \\\r\n  'http://localhost:8080/lists/1' \\\r\n  -H 'accept: */*'"
+							},
+							"response": []
+						},
+						{
+							"name": "buscar por id",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseURL}}/lists/buscarid/2",
+									"host": [
+										"{{baseURL}}"
+									],
+									"path": [
+										"lists",
+										"buscarid",
+										"2"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'GET' \\\r\n  'http://localhost:8080/lists/buscarid/2' \\\r\n  -H 'accept: */*'"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "canciones",
+					"item": [
+						{
+							"name": "listar",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/api/canciones",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"api",
+										"canciones"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "buscar por id",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/api/canciones/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"api",
+										"canciones",
+										"1"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'GET' \\\r\n  'http://localhost:8080/api/canciones/1' \\\r\n  -H 'accept: */*'"
+							},
+							"response": []
+						},
+						{
+							"name": "agregar cancion",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n  \"titulo\": \"Imagine\",\r\n  \"artista\": \"John Lennon\",\r\n  \"album\": \"Imagine\",\r\n  \"anno\": \"1971\",\r\n  \"genero\": \"Rock\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:8080/api/canciones",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"api",
+										"canciones"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'POST' \\\r\n  'http://localhost:8080/api/canciones' \\\r\n  -H 'accept: */*' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -d '{\r\n  \"titulo\": \"Imagine\",\r\n  \"artista\": \"John Lennon\",\r\n  \"album\": \"Imagine\",\r\n  \"anno\": \"1971\",\r\n  \"genero\": \"Rock\"\r\n}'"
+							},
+							"response": []
+						},
+						{
+							"name": "elimianr por id",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer {{token}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/api/canciones/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"api",
+										"canciones",
+										"1"
+									]
+								},
+								"description": "Generated from cURL: curl -X 'DELETE' \\\r\n  'http://localhost:8080/api/canciones/1' \\\r\n  -H 'accept: */*'"
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "login",
+					"item": [
+						{
+							"name": "login",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "http://localhost:8080/api/auth/login?username=admin&password=admin",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "8080",
+									"path": [
+										"api",
+										"auth",
+										"login"
+									],
+									"query": [
+										{
+											"key": "username",
+											"value": "admin"
+										},
+										{
+											"key": "password",
+											"value": "admin"
+										}
+									]
+								},
+								"description": "Generated from cURL: curl -X 'POST' \\\r\n  'http://localhost:8080/api/auth/login?username=admin&password=admin' \\\r\n  -H 'accept: */*' \\\r\n  -d ''"
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "default"
+		}
+	]
+}

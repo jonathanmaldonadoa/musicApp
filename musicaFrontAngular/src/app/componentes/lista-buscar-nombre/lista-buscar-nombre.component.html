@@ -1,0 +1,10 @@
+<div class="container">
+  <h2 class="title">Buscar Listas por Nombre</h2>
+  <div class="form-group">
+    <input [(ngModel)]="nombre" placeholder="Nombre" class="input" />
+    <button (click)="buscar()" class="btn">Buscar</button>
+  </div>
+  <ul class="list">
+    <li *ngFor="let lista of listas" class="list-item">{{ lista.nombre }} - {{ lista.descripcion }}</li>
+  </ul>
+</div>

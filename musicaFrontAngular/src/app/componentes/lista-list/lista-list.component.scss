@@ -1,0 +1,25 @@
+.container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+.list {
+  list-style: none;
+  padding: 0;
+}
+.list-item {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #eee;
+  color: #222;
+}
+.list-item:last-child {
+  border-bottom: none;
+}

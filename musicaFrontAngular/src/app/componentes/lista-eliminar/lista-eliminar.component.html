@@ -1,0 +1,8 @@
+<div class="container">
+	<h2 class="title">Eliminar Lista de Reproducción</h2>
+	<div class="form-group">
+		<input [(ngModel)]="id" placeholder="ID" type="number" class="input" />
+		<button (click)="eliminar()" class="btn">Eliminar</button>
+	</div>
+	<p *ngIf="eliminado" class="success">Lista eliminada correctamente.</p>
+</div>

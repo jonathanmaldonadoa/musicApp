@@ -1,0 +1,11 @@
+<div class="container">
+  <h2 class="title">Iniciar Sesión</h2>
+  <h3>usuario: admin  | password: admin</h3>
+  <form [formGroup]="form" (ngSubmit)="login2()" class="form-group">
+    <input formControlName="username" placeholder="Usuario" class="input" />
+    <input formControlName="password" type="password" placeholder="Contraseña" class="input" />
+    <button type="submit" [disabled]="form.invalid" class="btn">Entrar</button>
+  </form>
+  <p *ngIf="error" class="error">{{ error }}</p>
+  <p *ngIf="token" class="success">Token: {{ token }}</p>
+</div>

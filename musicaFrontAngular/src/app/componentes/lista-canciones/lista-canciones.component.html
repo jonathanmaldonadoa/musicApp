@@ -1,0 +1,16 @@
+
+<div class="container">
+  <h2 class="title">Canciones de la Lista</h2>
+  <div class="form-group">
+    <input [(ngModel)]="nombre" placeholder="Nombre de la lista" class="input" />
+    <button (click)="buscar()" class="btn" [disabled]="buscando">Buscar</button>
+  </div>
+  <div *ngIf="buscando" class="result">Buscando...</div>
+  <div *ngIf="error" class="error">{{ error }}</div>
+  <div *ngIf="lista" class="result">
+    <h3 class="subtitle">{{ lista.nombre }}</h3>
+    <ul class="song-list">
+      <li *ngFor="let cancion of lista.canciones" class="song-item">{{ cancion.titulo }}</li>
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,28 @@
+<div class="cancion-list">
+  <h2>Listado de Canciones</h2>
+  <a routerLink="/canciones/nueva" class="btn-nueva-cancion">Crear nueva canción</a>
+  <div *ngIf="loading">Cargando...</div>
+  <table *ngIf="!loading && canciones.length > 0">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Título</th>
+        <th>Artista</th>
+        <th>Álbum</th>
+        <th>Año</th>
+        <th>Género</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let cancion of canciones">
+        <td>{{ cancion.id }}</td>
+        <td>{{ cancion.titulo }}</td>
+        <td>{{ cancion.artista }}</td>
+        <td>{{ cancion.album }}</td>
+        <td>{{ cancion.anno }}</td>
+        <td>{{ cancion.genero }}</td>
+      </tr>
+    </tbody>
+  </table>
+  <div *ngIf="!loading && canciones.length === 0">No hay canciones registradas.</div>
+</div>

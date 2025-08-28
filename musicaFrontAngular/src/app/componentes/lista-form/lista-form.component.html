@@ -1,0 +1,9 @@
+<div class="container">
+  <h2 class="title">Crear Lista de Reproducción</h2>
+  <form [formGroup]="form" (ngSubmit)="crear()" class="form-group">
+    <input formControlName="nombre" placeholder="Nombre" class="input" />
+    <input formControlName="descripcion" placeholder="Descripción" class="input" />
+    <button type="submit" [disabled]="form.invalid" class="btn">Crear</button>
+  </form>
+  <p *ngIf="creada" class="success">Lista creada correctamente.</p>
+</div>

@@ -1,0 +1,26 @@
+<h2>Crear Nueva Canción</h2>
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <div>
+    <label>Título:</label>
+    <input formControlName="titulo" />
+  </div>
+  <div>
+    <label>Artista:</label>
+    <input formControlName="artista" />
+  </div>
+  <div>
+    <label>Álbum:</label>
+    <input formControlName="album" />
+  </div>
+  <div>
+    <label>Año:</label>
+    <input formControlName="anno" />
+  </div>
+  <div>
+    <label>Género:</label>
+    <input formControlName="genero" />
+  </div>
+  <button type="submit" [disabled]="loading || form.invalid">Crear</button>
+</form>
+<div *ngIf="success" style="color: green;">¡Canción creada exitosamente!</div>
+<div *ngIf="error" style="color: red;">{{ error }}</div>
