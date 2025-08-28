@@ -33,7 +33,7 @@ Sigue estos pasos para poner en marcha el proyecto en tu máquina local.
 
 #### 1. Requisitos previos
 
-* **Java JDK 17 o superior**
+* **Java JDK 21 o superior**
 * **Node.js 20** y **npm**
 * **Maven**
 
